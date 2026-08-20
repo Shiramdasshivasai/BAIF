@@ -111,3 +111,12 @@ Uploaded files
 Generated translated files
 Python cache files
 Local environment/secrets
+
+
+Create/sign into a Hugging Face account.
+Accept the access conditions for both models.
+Authenticate locally if required.
+Run:
+python download_model.py
+
+If your current machine already downloaded these models successfully without authentication, that's fine; the script will simply reuse the local files.
