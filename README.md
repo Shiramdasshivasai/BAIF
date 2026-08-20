@@ -120,3 +120,14 @@ Run:
 python download_model.py
 
 If your current machine already downloaded these models successfully without authentication, that's fine; the script will simply reuse the local files.
+
+
+Model Weights Directory:
+The downloaded model folders (e.g., models/indictrans2-en-indic and models/indictrans2-indic-en) must exist at the exact paths defined in config.py.
+
+PyTorch with CUDA Installed:
+Their virtual environment must have the CUDA-enabled build of PyTorch installed. They can verify this quickly by running:
+
+DOS
+venv\Scripts\python.exe -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0))"
+If it returns True along with their GPU name (e.g., True NVIDIA GeForce RTX ...), the pipeline will instantly execute on their GPU.
